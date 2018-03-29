@@ -16,8 +16,11 @@ börja med kontakter och att redigera i din kontaktlista.
 
 # 2018-03-29
 ## Vad har jag gjort?
+Skrivit mer kod och gjort min main css, även arbetat med min projekt beskrivning, såsom vyer och sekvensdiagram. 
 ## Vad var svårt/problem?
+Css koden blev lite fel men det löste sig till slut.
 ## Vad ska du göra nästa gång?
+Fortsätta koda och göra mina slim filer och massa annat.
 
 # 2018-03-05
 ## Vad har jag gjort?
