@@ -32,6 +32,8 @@ fortsätta koda och börja med själva kontakterna.
 
 # 2018-04-12
 ## Vad har jag gjort?
+Jag har skrivit koden till att kunna skapa mina kontakter och skrivit ner css koden.
 ## Vad var svårt/problem?
+Lite css problem, men det löste sig till slut.
 ## Vad ska du göra nästa gång?
-
+fortsätta med css koden och börja med edit och delete koden för contacts.
