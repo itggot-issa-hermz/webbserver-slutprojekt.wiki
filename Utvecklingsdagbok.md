@@ -22,12 +22,15 @@ Css koden blev lite fel men det löste sig till slut.
 ## Vad ska du göra nästa gång?
 Fortsätta koda och göra mina slim filer och massa annat.
 
-# 2018-03-05
+# 2018-04-05
 ## Vad har jag gjort?
+Har gjort de mest slim filerna och kodat en hel del.
 ## Vad var svårt/problem?
+Kodproblem.
 ## Vad ska du göra nästa gång?
+fortsätta koda och börja med själva kontakterna.
 
-# 2018-03-12
+# 2018-04-12
 ## Vad har jag gjort?
 ## Vad var svårt/problem?
 ## Vad ska du göra nästa gång?
