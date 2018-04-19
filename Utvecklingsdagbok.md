@@ -37,3 +37,12 @@ Jag har skrivit koden till att kunna skapa mina kontakter och skrivit ner css ko
 Lite css problem, men det löste sig till slut.
 ## Vad ska du göra nästa gång?
 fortsätta med css koden och börja med edit och delete koden för contacts.
+
+# 2018-04-19
+## Vad har jag gjort?
+Jag har skrivit css kod.
+## Vad var svårt/problem?
+Lite css grid problem.
+## Vad ska du göra nästa gång?
+Börja med edit och delete koden för contacts.
+
