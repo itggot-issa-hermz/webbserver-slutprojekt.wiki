@@ -46,3 +46,19 @@ Lite css grid problem.
 ## Vad ska du göra nästa gång?
 Börja med edit och delete koden för contacts.
 
+# 2018-04-26
+## Vad har jag gjort?
+Skrivit kod och gjort klart edit och delete koden. 
+## Vad var svårt/problem?
+kodproblem.
+## Vad ska du göra nästa gång?
+fin slipa.
+
+# 2018-05-3
+## Vad har jag gjort?
+jag har gjort klart koden.
+## Vad var svårt/problem?
+Lite kodproblem igen. 
+## Vad ska du göra nästa gång?
+lämna in uppgiften.
+
