@@ -26,7 +26,7 @@ Fortsätta koda och göra mina slim filer och massa annat.
 ## Vad har jag gjort?
 Har gjort de mest slim filerna och kodat en hel del.
 ## Vad var svårt/problem?
-Kodproblem.
+Hade lite problem med att skriva formulären och skriva dom rätt och på ett lätt läst sätt.
 ## Vad ska du göra nästa gång?
 fortsätta koda och börja med själva kontakterna.
 
@@ -34,7 +34,7 @@ fortsätta koda och börja med själva kontakterna.
 ## Vad har jag gjort?
 Jag har skrivit koden till att kunna skapa mina kontakter och skrivit ner css koden.
 ## Vad var svårt/problem?
-Lite css problem, men det löste sig till slut.
+Lite css problem med flexbox, men det löste sig till slut.
 ## Vad ska du göra nästa gång?
 fortsätta med css koden och börja med edit och delete koden för contacts.
 
@@ -42,7 +42,7 @@ fortsätta med css koden och börja med edit och delete koden för contacts.
 ## Vad har jag gjort?
 Jag har skrivit css kod.
 ## Vad var svårt/problem?
-Lite css grid problem.
+Css grid problem, fick söka upp hur grid fungerar för att lära mig mer om den kod strukturen.
 ## Vad ska du göra nästa gång?
 Börja med edit och delete koden för contacts.
 
@@ -50,7 +50,7 @@ Börja med edit och delete koden för contacts.
 ## Vad har jag gjort?
 Skrivit kod och gjort klart edit och delete koden. 
 ## Vad var svårt/problem?
-kodproblem.
+Att koppla det till databasen var lite klurigt. Det här med att även radera kontakterna från databasen.
 ## Vad ska du göra nästa gång?
 fin slipa.
 
@@ -58,7 +58,7 @@ fin slipa.
 ## Vad har jag gjort?
 jag har gjort klart koden.
 ## Vad var svårt/problem?
-Lite kodproblem igen. 
+Det blev lite klurigt med att få designen och bli snygg med hjälp av css, eftersom Chrome inte visade mina ändringar av css koden. Annars fungerade mina funktioner som de skulle.
 ## Vad ska du göra nästa gång?
 lämna in uppgiften.
 
