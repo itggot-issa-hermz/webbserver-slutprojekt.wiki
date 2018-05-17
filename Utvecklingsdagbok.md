@@ -10,7 +10,7 @@ Börja med vagrant och börja koda min register och log in kod.
 ## Vad har jag gjort?
 Har gjort klart register och log in koden.
 ## Vad var svårt/problem?
-Kod problem, kunde inte logga in i början.
+Kod problem, kunde inte logga in i början utan att den kraschade. Eftersom den inte kunde hitta log in uppgifterna i databasen.
 ## Vad ska du göra nästa gång?
 börja med kontakter och att redigera i din kontaktlista.
 
