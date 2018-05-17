@@ -4,15 +4,15 @@ Jag har ritat upp mitt ER-diagram och även skrivit min projektbeskrivning. Gjor
 ## Vad var svårt/problem?
 ER-diagrammen blev lite kluriga.
 ## Vad ska du göra nästa gång?
-Börja med vagrant och börja koda min register och log in kod.
+Börja med vagrant koden i cmd och koppla det till min applikations mapp på datorn. Även börja koda min register och log in kod ifall jag har tid kvar av nästa lektion.
 
 # 2018-03-22
 ## Vad har jag gjort?
-Har gjort klart register och log in koden, även deras formulär i slim filerna jag har. La till Bcrypt gemet i applikationen också.
+Har gjort klart register och log in koden, även deras formulär i slim filerna har jag gjort. La till Bcrypt gemet i applikationen också.
 ## Vad var svårt/problem?
 Kod problem, kunde inte logga in i början utan att den kraschade. Eftersom den inte kunde hitta log in uppgifterna i databasen. Applikationen registrerade inte heller in uppgifterna i databasen med ett krypterat lösenord men jag löste problemet till slut.
 ## Vad ska du göra nästa gång?
-börja med kontakter och att redigera i din kontaktlista.
+Börja koda lite css för att det blir enklare att se ifall min applikation fungerar som den ska.
 
 # 2018-03-29
 ## Vad har jag gjort?
